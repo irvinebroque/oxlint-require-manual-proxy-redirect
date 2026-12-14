@@ -1,0 +1,44 @@
+{
+  "name": "oxlint-require-manual-proxy-redirect",
+  "version": "0.1.0",
+  "description": "Oxlint plugin requiring literal redirect: 'manual' on outbound fetch() calls in credential proxy code.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brendan Irvine-Broque",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/irvinebroque/oxlint-require-manual-proxy-redirect.git"
+  },
+  "homepage": "https://github.com/irvinebroque/oxlint-require-manual-proxy-redirect#readme",
+  "bugs": {
+    "url": "https://github.com/irvinebroque/oxlint-require-manual-proxy-redirect/issues"
+  },
+  "exports": "./src/index.mjs",
+  "main": "./src/index.mjs",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "oxlint",
+    "oxlint-plugin",
+    "oxc",
+    "linter",
+    "fetch",
+    "proxy",
+    "redirect",
+    "ssrf",
+    "credentials",
+    "security"
+  ],
+  "peerDependencies": {
+    "oxlint": ">=1.0.0"
+  },
+  "devDependencies": {
+    "oxlint": "^1.97.0"
+  }
+}
